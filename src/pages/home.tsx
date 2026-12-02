@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 
 export default function Home() {
   const accentColors = [
-    "hsl(38 85% 55%)",   // 01 StaylaOp — yellow
-    "hsl(38 85% 55%)",   // 02 Recoupa — yellow
+    "hsl(38 85% 55%)",   // 01 Recoupa — yellow
+    "hsl(38 85% 55%)",   // 02 StaylaOp — yellow
     "hsl(38 85% 55%)",   // 03 Spoto — yellow
     "hsl(212 62% 48%)",   // 04 Menstars — blue
     "hsl(212 62% 48%)",   // 05 Fix Messy — blue
@@ -30,8 +30,8 @@ export default function Home() {
   ];
 
   const apps = [
-    { name: "StaylaOp", url: "https://staylaop.com", description: "Own a group home, run it efficiently, stay above the competition." },
     { name: "Recoupa", url: "https://recoupafi.com", description: "Crypto is bad. Recoupa is breaking bad." },
+    { name: "StaylaOp", url: "https://staylaop.com", description: "Own a group home, run it efficiently, stay above the competition." },
     { name: "Spoto", url: "https://usespoto.com", description: "Boost your social media engagement. Be the first to spin it." },
     { name: "Menstars", url: "https://menstarshq.com", description: "My Engager Network — star and reward your top engagers" },
     { name: "Fix Messy", url: "https://fixmessy.onrender.com", description: "Reorganize any space from a photo" },
