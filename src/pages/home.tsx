@@ -44,7 +44,6 @@ export default function Home() {
     { name: "Thinsk Media", url: "https://thinskmedia.com", description: "AI-powered Digital Marketing" },
     { name: "Captain Tok", url: "https://captaintok.com", description: "Books & Consulting" },
     { name: "Paigent", url: "https://paigent.app", description: "Build income from Photography" },
-    { name: "Made Kids", url: "https://madekidsmk.com", description: "Mentorship for content creators" },
     { name: "Praygent", url: "https://praygent.app", description: "Prayer content creators" },
     { name: "Data Clawd", url: "https://dataclawd.io", description: "Data Supply Chain" },
     { name: "Moomi", url: "https://moomi.pro", description: "AI agentic COO" },
