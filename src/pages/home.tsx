@@ -5,31 +5,33 @@ import { motion } from "framer-motion";
 
 export default function Home() {
   const accentColors = [
-    "hsl(38 85% 55%)",   // 01 Recoupa — yellow
-    "hsl(38 85% 55%)",   // 02 StaylaOp — yellow
-    "hsl(38 85% 55%)",   // 03 Spoto — yellow
-    "hsl(212 62% 48%)",   // 04 Menstars — blue
-    "hsl(212 62% 48%)",   // 05 Fix Messy — blue
-    "hsl(38 85% 55%)",   // 06 Prolice AI — yellow
-    "hsl(212 62% 48%)",   // 07 Bimyem Expressions — blue
-    "hsl(212 62% 48%)",   // 08 REMU — blue
-    "hsl(38 85% 55%)",   // 09 Believers Professional Network — yellow
-    "hsl(212 62% 48%)",   // 10 Accentrop Lab — blue
-    "hsl(38 85% 55%)",   // 11 Jhirah — yellow
-    "hsl(212 62% 48%)",   // 12 Thinsk Media — blue
-    "hsl(38 85% 55%)",   // 13 Captain Tok — yellow
-    "hsl(212 62% 48%)",   // 14 Paigent — blue
-    "hsl(38 85% 55%)",   // 15 Made Kids — yellow
-    "hsl(212 62% 48%)",   // 16 Praygent — blue
-    "hsl(38 85% 55%)",   // 17 Data Clawd — yellow
-    "hsl(212 62% 48%)",   // 18 Moomi — blue
-    "hsl(38 85% 55%)",   // 19 Lafsvegas — yellow
-    "hsl(212 62% 48%)",   // 20 Emogee — blue
-    "hsl(38 85% 55%)",   // 21 Atlas Games — yellow
-    "hsl(212 62% 48%)",   // 22 Prolorg — blue
+    "hsl(262 60% 65%)",  // 01 cuteyea — lilac
+    "hsl(38 85% 55%)",   // 02 Recoupa — yellow
+    "hsl(38 85% 55%)",   // 03 StaylaOp — yellow
+    "hsl(38 85% 55%)",   // 04 Spoto — yellow
+    "hsl(212 62% 48%)",   // 05 Menstars — blue
+    "hsl(212 62% 48%)",   // 06 Fix Messy — blue
+    "hsl(38 85% 55%)",   // 07 Prolice AI — yellow
+    "hsl(212 62% 48%)",   // 08 Bimyem Expressions — blue
+    "hsl(212 62% 48%)",   // 09 REMU — blue
+    "hsl(38 85% 55%)",   // 10 Believers Professional Network — yellow
+    "hsl(212 62% 48%)",   // 11 Accentrop Lab — blue
+    "hsl(38 85% 55%)",   // 12 Jhirah — yellow
+    "hsl(212 62% 48%)",   // 13 Thinsk Media — blue
+    "hsl(38 85% 55%)",   // 14 Captain Tok — yellow
+    "hsl(212 62% 48%)",   // 15 Paigent — blue
+    "hsl(38 85% 55%)",   // 16 Made Kids — yellow
+    "hsl(212 62% 48%)",   // 17 Praygent — blue
+    "hsl(38 85% 55%)",   // 18 Data Clawd — yellow
+    "hsl(212 62% 48%)",   // 19 Moomi — blue
+    "hsl(38 85% 55%)",   // 20 Lafsvegas — yellow
+    "hsl(212 62% 48%)",   // 21 Emogee — blue
+    "hsl(38 85% 55%)",   // 22 Atlas Games — yellow
+    "hsl(212 62% 48%)",   // 23 Prolorg — blue
   ];
 
   const apps = [
+    { name: "Cuteyea (Cute Affections)", url: "https://cuteyea.com", description: "Platonic companionship across the globe — connect with random friends without the pressure of cheating on your partner or the stress of its outcome." },
     { name: "Recoupa", url: "https://recoupafi.com", description: "Crypto is bad. Recoupa is breaking bad." },
     { name: "StaylaOp", url: "https://staylaop.com", description: "Own a group home, run it efficiently, stay above the competition." },
     { name: "Spoto", url: "https://usespoto.com", description: "Boost your social media engagement. Be the first to spin it." },
@@ -44,6 +46,7 @@ export default function Home() {
     { name: "Thinsk Media", url: "https://thinskmedia.com", description: "AI-powered Digital Marketing" },
     { name: "Captain Tok", url: "https://captaintok.com", description: "Books & Consulting" },
     { name: "Paigent", url: "https://paigent.app", description: "Build income from Photography" },
+    { name: "Made Kids", url: "https://madekidsmk.com", description: "Mentorship for content creators" },
     { name: "Praygent", url: "https://praygent.app", description: "Prayer content creators" },
     { name: "Data Clawd", url: "https://dataclawd.io", description: "Data Supply Chain" },
     { name: "Moomi", url: "https://moomi.pro", description: "AI agentic COO" },
