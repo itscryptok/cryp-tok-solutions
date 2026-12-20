@@ -31,7 +31,7 @@ export default function Home() {
   ];
 
   const apps = [
-    { name: "Cuteyea (Cute Affections)", url: "https://cuteyea.com", description: "Platonic companionship across the globe — Cuteyea (Cute Affections) connects you with random friends for genuine companionship — free from the pressure to cheat on your partner, and free from the stress and consequences that follow." },
+    { name: "Cuteyea (Cute Affections)", url: "https://cuteyea.com", description: "Spontaneous chats · Platonic companionship — Cuteyea (Cute Affections) connects you with people around the world for spontaneous chats intended to lead to genuine but platonic companionship — free from the pressure of cheating on your partner." },
     { name: "Recoupa", url: "https://recoupafi.com", description: "Crypto is bad. Recoupa is breaking bad." },
     { name: "StaylaOp", url: "https://staylaop.com", description: "Own a group home, run it efficiently, stay above the competition." },
     { name: "Spoto", url: "https://usespoto.com", description: "Boost your social media engagement. Be the first to spin it." },
