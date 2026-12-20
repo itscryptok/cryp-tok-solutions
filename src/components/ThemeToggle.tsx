@@ -4,10 +4,13 @@ import { useCallback, useEffect, useState } from "react";
 export const THEME_STORAGE_KEY = "cts-theme";
 export type ThemeName = "day" | "night";
 
-export function applyTheme(theme: ThemeName) {
+export function applyTheme(theme: ThemeName, persist = true) {
   const root = document.documentElement;
   root.classList.remove("dark");
   root.classList.toggle("night", theme === "night");
+  root.style.colorScheme = theme === "night" ? "dark" : "light";
+  root.style.background = theme === "night" ? "#0f0f0f" : "";
+  if (!persist) return;
   try {
     localStorage.setItem(THEME_STORAGE_KEY, theme);
   } catch {
@@ -15,17 +18,18 @@ export function applyTheme(theme: ThemeName) {
   }
 }
 
+/** Night is the default; only an explicit stored "day" choice opts out. */
 export function readStoredTheme(): ThemeName {
   try {
-    return localStorage.getItem(THEME_STORAGE_KEY) === "night" ? "night" : "day";
+    return localStorage.getItem(THEME_STORAGE_KEY) === "day" ? "day" : "night";
   } catch {
-    return "day";
+    return "night";
   }
 }
 
 /** Day/night toggle icon — sits at the far-right corner of the header. */
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<ThemeName>("day");
+  const [theme, setTheme] = useState<ThemeName>(() => readStoredTheme());
 
   useEffect(() => {
     setTheme(readStoredTheme());
