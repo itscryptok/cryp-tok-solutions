@@ -6,7 +6,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import { useEffect } from "react";
 
-import { applyTheme } from "@/components/ThemeToggle";
+import { applyTheme, readStoredTheme } from "@/components/ThemeToggle";
 
 const queryClient = new QueryClient();
 
@@ -20,13 +20,10 @@ function Router() {
 }
 
 function App() {
-  // Day mode is the default; a stored "night" choice wins over it.
+  // Night mode is the default; a stored explicit choice wins over it.
+  // Do not persist on load — only toggling saves a preference.
   useEffect(() => {
-    try {
-      applyTheme(localStorage.getItem("cts-theme") === "night" ? "night" : "day");
-    } catch {
-      applyTheme("day");
-    }
+    applyTheme(readStoredTheme(), false);
   }, []);
 
   return (
