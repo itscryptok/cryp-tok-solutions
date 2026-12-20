@@ -23,7 +23,7 @@
   --font-sans: var(--app-font-sans);
 }
 
-/* Day mode (default): dark gray + lime — matches the reference look */
+/* Day mode: dark gray + lime — matches the reference look */
 :root {
   --background: 222 9% 31%;
   --foreground: 0 0% 96%;
@@ -51,7 +51,7 @@
   --radius: 0px;
 }
 
-/* Night mode: the original deep-black / blue-gold theme */
+/* Night mode (default): the original deep-black / blue-gold theme */
 :root.night {
   --background: 0 0% 6%;
   --foreground: 0 0% 95%;
