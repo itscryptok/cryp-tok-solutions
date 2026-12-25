@@ -103,11 +103,9 @@ export default function Home() {
               Building the Future, One App at a Time.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
-              <a href="#about" data-testid="link-who-we-are">
-                <Button size="lg" className="rounded-none h-16 px-8 text-sm uppercase tracking-widest bg-primary hover:bg-white hover:text-black text-primary-foreground font-bold transition-all w-full sm:w-auto">
-                  Who we are
-                </Button>
-              </a>
+              <div className="flex h-10 w-full sm:w-auto items-center justify-center bg-primary px-8 text-sm font-bold uppercase tracking-widest text-primary-foreground select-none">
+                Who we are
+              </div>
             </div>
           </motion.div>
         </div>
